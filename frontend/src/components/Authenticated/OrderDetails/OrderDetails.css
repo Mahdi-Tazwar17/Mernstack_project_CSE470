@@ -1,0 +1,64 @@
+.progress-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    padding: 50px 0px;
+  }
+  
+  .progress-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+  
+  .circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 14px;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .circle.filled {
+    background: #28a745;
+  }
+  
+  .label {
+    margin-top: 10px;
+    font-size: 12px;
+    text-align: center;
+    color: #6c757d;
+  }
+  
+  .label.active {
+    color: #28a745;
+  }
+  
+  .line {
+    width: 50px;
+    height: 4px;
+    background: #e0e0e0;
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    z-index: 0;
+  }
+  
+  .line.filled {
+    background: #28a745;
+  }
+  
+  .progress-step:not(:last-child) .line {
+    position: absolute;
+    width: 100%;
+    height: 4px;
+  }
+  
